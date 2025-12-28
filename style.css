@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* WELCOME */
+.lock {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lock-box {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+  padding: 45px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.lock-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+}
+
+.lock-box button {
+  margin-top: 20px;
+  padding: 14px 40px;
+  border: none;
+  border-radius: 30px;
+  background: #fff;
+  color: #ff4f7a;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* MUSIC */
+#musicBtn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 26px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.3);
+  padding: 12px;
+  border-radius: 50%;
+  display: none;
+}
+
+#musicLine {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  font-size: 13px;
+  opacity: 0.9;
+  display: none;
+}
+
+/* MAIN */
+#main { display: none; }
+
+section {
+  padding: 60px 25px;
+}
+
+/* HERO */
+.hero {
+  background: rgba(0,0,0,0.25);
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+}
+
+#countdown {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* GLASS SECTIONS */
+.gesture, .memories, .slider, .wish {
+  background: rgba(255,255,255,0.22);
+  backdrop-filter: blur(10px);
+  margin: 25px;
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 220px;
+  height: 220px;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+}
+
+/* WISH BOX */
+.wish-box {
+  font-size: 20px;
+  min-height: 80px;
+}
+
+/* FOOTER */
+footer {
+  background: rgba(0,0,0,0.3);
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* FLOATING HEARTS */
+.hearts::before {
+  content: "💖 💗 💕 💞 💓";
+  position: fixed;
+  top: -10%;
+  left: 0;
+  width: 100%;
+  font-size: 30px;
+  animation: float 12s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes float {
+  to { transform: translateY(120vh); }
+}

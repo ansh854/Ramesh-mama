@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Mama  🎂</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- WELCOME SCREEN -->
+<div id="welcome" class="lock">
+  <div class="lock-box">
+    <h2>🎁 A Special Surprise For You</h2>
+    <p>Ek chhota sa pyaar bhara gift 💖</p>
+    <button onclick="start()">Tap to Begin 🎉</button>
+  </div>
+</div>
+
+<!-- MUSIC BUTTON -->
+<div id="musicBtn" onclick="toggleMusic()">🎵</div>
+<div id="musicLine">Is music ke saath thoda pyaar bhi sun lijiye 💖</div>
+
+<!-- MAIN CONTENT -->
+<div id="main">
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<section class="hero">
+  <h1>Happy Birthday<br>Mama  🎂</h1>
+  <p>1 January – Humari family ki shaan 💙</p>
+  <div id="countdown"></div>
+</section>
+
+<section class="gesture">
+  <h2>💐 Dil Se</h2>
+  <p>
+    Mamu,<br>
+    Aap sirf ek rishta nahi, balki humari taqat, humari muskaan aur humara bharosa ho.<br>
+    Aapke saath har pal aur bhi khoobsurat lagta hai ❤️
+  </p>
+</section>
+
+<section class="memories">
+  <h2>📸 Pyari Yaadein</h2>
+  <div class="gallery">
+    <img src="images/mama1.jpeg">
+    <img src="images/mama2.jpeg">
+    <img src="images/mama3.jpeg">
+  </div>
+</section>
+
+<section class="slider">
+  <h2>💌 Family Wishes</h2>
+  <div class="wish-box">
+    <span id="wishText"></span>
+  </div>
+</section>
+
+<section class="wish">
+  <h2>🎂 Special Wish</h2>
+  <p>
+    Bhagwan aapko lambi umar, achi sehat aur beshumaar khushiyan de.<br>
+    Aap humesha yun hi haste rahein 💖<br><br>
+    <b>– Aapki Family ❤️</b>
+  </p>
+</section>
+
+<footer>
+  Made with ❤️ only for Mamu
+</footer>
+
+</div>
+
+<div class="hearts"></div>
+
+</body>
+</html>
